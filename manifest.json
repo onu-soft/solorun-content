@@ -1,0 +1,39 @@
+{
+  "bundles": [
+    {
+      "id": "voices-ja",
+      "url": "https://github.com/onu-soft/solorun-content/releases/download/v1/voices-ja.srpk",
+      "size": 5657664,
+      "version": 117408751,
+      "files": 191
+    },
+    {
+      "id": "voices-en",
+      "url": "https://github.com/onu-soft/solorun-content/releases/download/v1/voices-en.srpk",
+      "size": 4833791,
+      "version": 208196025,
+      "files": 191
+    },
+    {
+      "id": "coach-ko-f-anc",
+      "url": "https://github.com/onu-soft/solorun-content/releases/download/v1/coach-ko-f-anc.srpk",
+      "size": 2620663,
+      "version": 42636330,
+      "files": 230
+    },
+    {
+      "id": "coach-ko-f-cute",
+      "url": "https://github.com/onu-soft/solorun-content/releases/download/v1/coach-ko-f-cute.srpk",
+      "size": 2461817,
+      "version": 257082889,
+      "files": 230
+    },
+    {
+      "id": "coach-ko-f-husky",
+      "url": "https://github.com/onu-soft/solorun-content/releases/download/v1/coach-ko-f-husky.srpk",
+      "size": 2672100,
+      "version": 158523914,
+      "files": 230
+    }
+  ]
+}
